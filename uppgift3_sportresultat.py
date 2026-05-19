@@ -19,8 +19,8 @@ score_liverpool = input("Hur många mål gjorde Liverpool? ")
 score_liverpool = int(score_liverpool)
 
 if score_tottenham > score_liverpool:
-    print("Tottenham vann!")
+    print("Tottenham vann med " + str(score_tottenham - score_liverpool) + " mål!")
 elif score_liverpool > score_tottenham:
-    print("Liverpool vann!")
+    print("Liverpool vann med " + str(score_liverpool - score_tottenham) + " mål!")
 else:
     print("Det blev oavgjort.")
