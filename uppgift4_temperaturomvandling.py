@@ -21,12 +21,24 @@ antal_grader = float(antal_grader)
 # om konvertering från celsius till fahrenheit
 if (typ_temperatur == "C" or typ_temperatur == "c"):
     grader_fahrenheit = 1.8 * antal_grader + 32
-    print( str(antal_grader) + " grader celsius blir " + str(grader_fahrenheit) + " grader Fahrenheit.")
+    print( str(antal_grader) + " grader celsius blir " + str(round(grader_fahrenheit, 2)) + " grader Fahrenheit.")
+    # om det är under 10 celsius/50 fahrenheit
+    if grader_fahrenheit < 50:
+        print("Kallt! Ta på dig vinterkläder!")
+    # om det är över 20 celsius/50 fahrenheit
+    if grader_fahrenheit > 68:
+        print("Varmt! Packa badkläder!")
 
 # eller om konvertering från fahrenheit till celsius
 elif (typ_temperatur == "F" or typ_temperatur == "f"):
     grader_celsius = (antal_grader - 32)/1.8
-    print(str(antal_grader) + " grader fahrenheit blir " + str(grader_celsius) + " grader Celsius.")
+    print(str(antal_grader) + " grader fahrenheit blir " + str(round(grader_celsius,2)) + " grader Celsius.")
+    # om det är under 10 celsius/50 fahrenheit
+    if grader_celsius < 10:
+        print("Kallt! Ta på dig vinterkläder!")
+    # om det är över 20 celsius/50 fahrenheit
+    if grader_celsius > 20:
+        print("Varmt! Packa badkläder!")
 
 # eller felmeddelande om användaren inte angett C eller F
 else:

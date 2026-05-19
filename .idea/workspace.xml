@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift4_version1_omvandla_från_celsius">
+    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift4_version2_välj_c_eller_f">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/uppgift4_temperaturomvandling.py" beforeDir="false" afterPath="$PROJECT_DIR$/uppgift4_temperaturomvandling.py" afterDir="false" />
     </list>
@@ -20,22 +20,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "lena-formpipe"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;lena-formpipe&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/lena-formpipe/02_villkor2.git",
-    "accountId": "2d186bf0-7bc3-4262-aa74-bcf678efecde"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/lena-formpipe/02_villkor2.git&quot;,
+    &quot;accountId&quot;: &quot;2d186bf0-7bc3-4262-aa74-bcf678efecde&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3DvzAzOAP9Qj23ZxiEQn80eYjc3" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -44,23 +44,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "Python.uppgift1.executor": "Run",
-    "Python.uppgift2_balder.executor": "Run",
-    "Python.uppgift3_sportresultat.executor": "Run",
-    "Python.uppgift4_temperaturomvandling.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.uppgift1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.uppgift2_balder.executor&quot;: &quot;Run&quot;,
+    &quot;Python.uppgift3_sportresultat.executor&quot;: &quot;Run&quot;,
+    &quot;Python.uppgift4_temperaturomvandling.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -75,7 +75,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779177191852</updated>
-      <workItem from="1779177192868" duration="12273000" />
+      <workItem from="1779177192868" duration="12331000" />
+      <workItem from="1779215552982" duration="838000" />
     </task>
     <task id="LOCAL−00001" summary="initial workspace files">
       <option name="closed" value="true" />
@@ -133,7 +134,14 @@
       <option name="presentableId" value="LOCAL−00008" />
       <updated>1779207113231</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL−00009" summary="Uppgift4_version2_välj_c_eller_f">
+      <option name="closed" value="true" />
+      <created>1779209001844</created>
+      <option name="number" value="LOCAL−00009" />
+      <option name="presentableId" value="LOCAL−00009" />
+      <updated>1779209001844</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -148,7 +156,8 @@
     <MESSAGE value="Uppgift3_del2_oavgjort" />
     <MESSAGE value="Uppgift3_del3_vinst_i_siffror" />
     <MESSAGE value="Uppgift4_version1_omvandla_från_celsius" />
-    <option name="LAST_COMMIT_MESSAGE" value="Uppgift4_version1_omvandla_från_celsius" />
+    <MESSAGE value="Uppgift4_version2_välj_c_eller_f" />
+    <option name="LAST_COMMIT_MESSAGE" value="Uppgift4_version2_välj_c_eller_f" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift4_temperaturomvandling.coverage" NAME="uppgift4_temperaturomvandling Coverage Results" MODIFIED="1779208913753" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
