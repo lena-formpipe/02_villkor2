@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift3_del1">
-      <change beforePath="$PROJECT_DIR$/uppgift3_sportresultat.py" beforeDir="false" afterPath="$PROJECT_DIR$/uppgift3_sportresultat.py" afterDir="false" />
+    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift3_del3_vinst_i_siffror">
+      <change afterPath="$PROJECT_DIR$/uppgift4_temperaturomvandling.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +51,7 @@
     "Python.uppgift1.executor": "Run",
     "Python.uppgift2_balder.executor": "Run",
     "Python.uppgift3_sportresultat.executor": "Run",
+    "Python.uppgift4_temperaturomvandling.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -73,7 +75,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779177191852</updated>
-      <workItem from="1779177192868" duration="6797000" />
+      <workItem from="1779177192868" duration="10335000" />
     </task>
     <task id="LOCAL−00001" summary="initial workspace files">
       <option name="closed" value="true" />
@@ -110,7 +112,21 @@
       <option name="presentableId" value="LOCAL−00005" />
       <updated>1779197627146</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL−00006" summary="Uppgift3_del2_oavgjort">
+      <option name="closed" value="true" />
+      <created>1779197697980</created>
+      <option name="number" value="LOCAL−00006" />
+      <option name="presentableId" value="LOCAL−00006" />
+      <updated>1779197697980</updated>
+    </task>
+    <task id="LOCAL−00007" summary="Uppgift3_del3_vinst_i_siffror">
+      <option name="closed" value="true" />
+      <created>1779198063686</created>
+      <option name="number" value="LOCAL−00007" />
+      <option name="presentableId" value="LOCAL−00007" />
+      <updated>1779198063686</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -122,11 +138,14 @@
     <MESSAGE value="Uppgift1" />
     <MESSAGE value="Uppgift2 balder" />
     <MESSAGE value="Uppgift3_del1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Uppgift3_del1" />
+    <MESSAGE value="Uppgift3_del2_oavgjort" />
+    <MESSAGE value="Uppgift3_del3_vinst_i_siffror" />
+    <option name="LAST_COMMIT_MESSAGE" value="Uppgift3_del3_vinst_i_siffror" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/02_villkor2$uppgift4_temperaturomvandling.coverage" NAME="uppgift4_temperaturomvandling Coverage Results" MODIFIED="1779206991740" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$main.coverage" NAME="main Coverage Results" MODIFIED="1779177742994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/02_villkor2$uppgift3_sportresultat.coverage" NAME="uppgift3_sportresultat Coverage Results" MODIFIED="1779197674794" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/02_villkor2$uppgift3_sportresultat.coverage" NAME="uppgift3_sportresultat Coverage Results" MODIFIED="1779197989797" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift2_balder.coverage" NAME="uppgift2_balder Coverage Results" MODIFIED="1779195950278" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift1.coverage" NAME="uppgift1 Coverage Results" MODIFIED="1779180383676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
