@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift2 balder">
-      <change afterPath="$PROJECT_DIR$/uppgift3_sportresultat.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift3_del1">
+      <change beforePath="$PROJECT_DIR$/uppgift3_sportresultat.py" beforeDir="false" afterPath="$PROJECT_DIR$/uppgift3_sportresultat.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,7 +73,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1779177191852</updated>
-      <workItem from="1779177192868" duration="6711000" />
+      <workItem from="1779177192868" duration="6797000" />
     </task>
     <task id="LOCAL−00001" summary="initial workspace files">
       <option name="closed" value="true" />
@@ -104,7 +103,14 @@
       <option name="presentableId" value="LOCAL−00004" />
       <updated>1779182141501</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL−00005" summary="Uppgift3_del1">
+      <option name="closed" value="true" />
+      <created>1779197627146</created>
+      <option name="number" value="LOCAL−00005" />
+      <option name="presentableId" value="LOCAL−00005" />
+      <updated>1779197627146</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -115,11 +121,12 @@
     <MESSAGE value="Hello world" />
     <MESSAGE value="Uppgift1" />
     <MESSAGE value="Uppgift2 balder" />
-    <option name="LAST_COMMIT_MESSAGE" value="Uppgift2 balder" />
+    <MESSAGE value="Uppgift3_del1" />
+    <option name="LAST_COMMIT_MESSAGE" value="Uppgift3_del1" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/02_villkor2$main.coverage" NAME="main Coverage Results" MODIFIED="1779177742994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/02_villkor2$uppgift3_sportresultat.coverage" NAME="uppgift3_sportresultat Coverage Results" MODIFIED="1779197577168" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/02_villkor2$uppgift3_sportresultat.coverage" NAME="uppgift3_sportresultat Coverage Results" MODIFIED="1779197674794" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift2_balder.coverage" NAME="uppgift2_balder Coverage Results" MODIFIED="1779195950278" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift1.coverage" NAME="uppgift1 Coverage Results" MODIFIED="1779180383676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>

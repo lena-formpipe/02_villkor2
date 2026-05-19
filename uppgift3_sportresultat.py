@@ -23,4 +23,4 @@ if score_tottenham > score_liverpool:
 elif score_liverpool > score_tottenham:
     print("Liverpool vann!")
 else:
-    print("Jag kan inte räkna ut vem som vann.")
+    print("Det blev oavgjort.")
