@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift4_version2_välj_c_eller_f">
+    <list default="true" id="ef1d1dfc-1b6d-414b-be3f-2623d2059423" name="Changes" comment="Uppgift4_version3_skriv_ut_varmt_eller_kallt">
+      <change afterPath="$PROJECT_DIR$/uppgift5_miniräknare.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/uppgift4_temperaturomvandling.py" beforeDir="false" afterPath="$PROJECT_DIR$/uppgift4_temperaturomvandling.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,23 +44,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.uppgift1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.uppgift2_balder.executor&quot;: &quot;Run&quot;,
-    &quot;Python.uppgift3_sportresultat.executor&quot;: &quot;Run&quot;,
-    &quot;Python.uppgift4_temperaturomvandling.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "Python.uppgift1.executor": "Run",
+    "Python.uppgift2_balder.executor": "Run",
+    "Python.uppgift3_sportresultat.executor": "Run",
+    "Python.uppgift4_temperaturomvandling.executor": "Run",
+    "Python.uppgift5_miniräknare.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -76,7 +77,7 @@
       <option name="presentableId" value="Default" />
       <updated>1779177191852</updated>
       <workItem from="1779177192868" duration="12331000" />
-      <workItem from="1779215552982" duration="838000" />
+      <workItem from="1779215552982" duration="8366000" />
     </task>
     <task id="LOCAL−00001" summary="initial workspace files">
       <option name="closed" value="true" />
@@ -141,7 +142,14 @@
       <option name="presentableId" value="LOCAL−00009" />
       <updated>1779209001844</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL−00010" summary="Uppgift4_version3_skriv_ut_varmt_eller_kallt">
+      <option name="closed" value="true" />
+      <created>1779216630010</created>
+      <option name="number" value="LOCAL−00010" />
+      <option name="presentableId" value="LOCAL−00010" />
+      <updated>1779216630011</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -157,13 +165,15 @@
     <MESSAGE value="Uppgift3_del3_vinst_i_siffror" />
     <MESSAGE value="Uppgift4_version1_omvandla_från_celsius" />
     <MESSAGE value="Uppgift4_version2_välj_c_eller_f" />
-    <option name="LAST_COMMIT_MESSAGE" value="Uppgift4_version2_välj_c_eller_f" />
+    <MESSAGE value="Uppgift4_version3_skriv_ut_varmt_eller_kallt" />
+    <option name="LAST_COMMIT_MESSAGE" value="Uppgift4_version3_skriv_ut_varmt_eller_kallt" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/02_villkor2$uppgift4_temperaturomvandling.coverage" NAME="uppgift4_temperaturomvandling Coverage Results" MODIFIED="1779208913753" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/02_villkor2$uppgift4_temperaturomvandling.coverage" NAME="uppgift4_temperaturomvandling Coverage Results" MODIFIED="1779216585200" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$main.coverage" NAME="main Coverage Results" MODIFIED="1779177742994" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift3_sportresultat.coverage" NAME="uppgift3_sportresultat Coverage Results" MODIFIED="1779197989797" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift2_balder.coverage" NAME="uppgift2_balder Coverage Results" MODIFIED="1779195950278" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/02_villkor2$uppgift1.coverage" NAME="uppgift1 Coverage Results" MODIFIED="1779180383676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/02_villkor2$uppgift5_miniräknare.coverage" NAME="uppgift5_miniräknare Coverage Results" MODIFIED="1779266253682" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
